@@ -1,0 +1,9 @@
+{
+  "name": "scout-token-desk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Source-backed Solana token investigation with Steve Capital and Ace Data Cloud",
+  "scripts": {"start": "node server.mjs", "test": "node --test server.test.mjs"},
+  "engines": {"node": ">=18"}
+}
