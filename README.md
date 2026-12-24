@@ -1,41 +1,84 @@
-# Scout — know the token before the trade
+# Scout ↗
+### Know the token before the trade.
 
-A token investigation desk built for Steve Capital × Ace Data Cloud. Scout turns token identity, project disclosures, audit scope, and execution risks into a source-backed research dossier.
+**A clear view of what we know, what is missing, and where each claim came from.**
 
-## Run locally
+[Try Scout](https://precious-otter-408ed7.netlify.app/) · [Watch the demo](https://x.com/gekco_dev/status/2136228623569023205) · [Backup site](https://0xgekco.github.io/scout-token-desk/)
 
-Requires Node.js 18+; no dependencies or credentials are required for the public market interface.
+![Scout token desk on desktop](scout-desktop.jpg)
 
-```bash
+## What we built
+
+Token names can be copied. Search results can be wrong. A pool price alone does not tell you what can go wrong.
+
+Scout helps you check an **exact Solana token mint** before you put funds at risk. Our Steve workflow uses **Ace search and Ace model calls** to find sources, ask follow-up questions, and keep gaps in view. The web app turns that work into a desk you can explore.
+
+## Try it in one minute
+
+1. Open the demo and use the JUP sample.
+2. View the live pool data and compare price and liquidity.
+3. Open the findings. Read the source and the open questions.
+4. View the Steve receipts and Ace usage traces.
+5. Change the amount, then export the report as JSON.
+
+Paste a new mint to fetch its public pool data and get five research prompts to run in Steve. **New tokens never inherit JUP's findings.**
+
+## Where Ace adds value
+
+| Step | What Ace does | What Scout keeps |
+| --- | --- | --- |
+| Find | Search for token identity, supply, audits, incidents and trade risks | Links to the sources |
+| Follow up | Make a new search when a result is thin or off topic | The gaps, even if a search finds nothing |
+| Explain | Use an Ace-hosted model in Steve to write the findings | Scope and limits of each claim |
+| Prove | Record tool receipts and billed calls | A trail the judge can check |
+
+The research runs **inside Steve**, through the saved Ace MCP connection `Scout`. Model calls use the custom endpoint `https://api.acedata.cloud/openai` with `gpt-4.1-mini`. The public web app holds no keys. Its live pool data comes from the public DEX Screener API.
+
+## Real work, with proof
+
+| Verified account snapshot | Result |
+| --- | --- |
+| Successful Ace searches in Steve | **18** |
+| Successful Ace model billing records | **37** |
+| Ace Credits consumed | **2.918930** |
+| Steve wallet after the swap | **20 USDC + about 0.002356 SOL** |
+
+[View the latest usage ledger](scout-latest-usage-evidence.json). Model-call counts include runtime discovery, including discovery during an aborted run; they are not 37 completed reports. The site and public post show the earlier **12-search / 14-model-call** snapshot. Six later searches added follow-up coverage. Both snapshots are real.
+
+### A real Steve swap
+
+The owner reviewed and signed a **0.10 USDC → SOL** swap in Steve. Steve Activity shows **Swap completed / SUCCESS / jupiter_swap**. Solana RPC confirms slot **485568837**, with no transaction error. The wallet still held **20 USDC** after the swap.
+
+[View the confirmed swap on Solscan](https://solscan.io/tx/2WvMJBxWFCd5SSaNiPpmHrXNfuVrcYvSZDVSqrAttxDzcLSsaHmFWuA6Fbhaq4NThDLjo2c5U69E6whCLHsqeC9c) · [View the original 20.1 USDC funding](https://solscan.io/tx/313g7cyVwJcc5LMBQoRjmYE7JvvX3remYRLnYXBxCB9Qv6EJNUKAJcoXrudKHermg5NsPjKwHcuYKErKrsSVo1Bt)
+
+Steve handle: **@gekco_trader**. Workflow: **Scout**. Agent wallet: `J8kKHETVx25Wtd6tpf9KcWR6amvVzM94G1b3mj4n6nFE`.
+
+## Facts and gaps
+
+For JUP, we checked original sources for identity, team vesting, audit scope, an old social-account incident and route expiry. A separate read-only Solana snapshot at finalized slot **485531975** shows **no mint authority and no freeze authority**.
+
+The verdict is **NEEDS MORE EVIDENCE**. Holder share, incident response, live trade checks and token warnings remain open. An audit of one component is not a safety stamp for the token. The web app does not quote, sign or trade; the separate Steve swap was reviewed and signed by the owner. Agent registration and Arena XP remain subject to verification.
+
+## Works on a phone, too
+
+<img src="scout-mobile.jpg" alt="Scout on a phone" width="340" />
+
+## Run it locally
+
+Node.js 18 or newer. No install or key is needed.
+
+```sh
 node server.mjs
 ```
 
-Open `http://127.0.0.1:8787`. The server binds only to localhost. Open `scout-standalone.html` for an offline version of the recorded research. Live market context requires the local server or HTTPS hosting. The normal `index.html` can be served directly on GitHub Pages; it requests the public DEX Screener endpoint using CORS and requires no backend or secret.
+Open `http://127.0.0.1:8787`. For the saved research without a server, open `scout-standalone.html`. Live pool data needs the local server or HTTPS hosting.
 
-## Working features
+## Checks we ran
 
-- Validate a Solana mint and retrieve public DEX Screener pool data.
-- Review a JUP research dossier produced through twelve Ace Search requests inside Steve, with original-source checks performed afterward.
-- Show price/liquidity differences between pools, without pretending they are executable swap quotes.
-- Change a proposed amount and see indicative token units. No wallet connection or signing exists in this app.
-- Generate five focused research prompts for any supplied mint, ready to run in Steve's connected Ace tools.
-- Inspect source scope, unresolved questions, twelve Steve receipts, and matching provider billing records.
-- Export a report with the public market snapshot and recorded evidence.
+Four tests pass: decoded mint checks, exact-mint pool matching, safe links, static file isolation and billing consistency. Browser checks covered sources, receipts, amount changes, invalid mints, new tokens and JSON export. Layout checks passed at 375, 768, 1024 and 1440 pixels.
 
-## Where Ace runs
+```sh
+npm test
+```
 
-The twelve actual research requests ran through Steve's connected `ace-serp` MCP. The main Steve model used the owner's custom Ace endpoint with `gpt-4.1-mini`. Billing export records show twelve successful Google SERP calls and fourteen successful model calls, consuming approximately 0.406325 Credits in total for the recorded window.
-
-The standalone frontend displays those recorded results. It does not extract Steve credentials or run a hidden bridge. New paid research runs must be performed inside Steve with the selected contest account. Public pool lookups are separate from Ace research.
-
-## Limits
-
-The dossier is an investigation, not an investment recommendation or security audit. A separate read-only mainnet RPC snapshot at finalized slot 485531975 shows null mint and freeze authorities for JUP. Holder concentration remains unchecked. The report has no current incident clearance, live swap quote, transaction simulation, or signing capability. Its verdict is **NEEDS MORE EVIDENCE**.
-
-The project evidence establishes the recorded research and provider deductions. Agent registration, Arena activity and competition eligibility are verified separately by the organizers.
-
-## Validation
-
-`npm test` verifies decoded mint validation, exact-mint pool filtering, unknown numeric values, safe external links, static file isolation and recorded billing consistency. Four tests pass. Browser checks exercised JUP findings, source scope, receipt inspection, amount changes, invalid mint feedback, another token without inherited findings, and JSON export. Responsive overflow checks passed at 375, 768, 1024 and 1440 pixels.
-
-A targeted follow-up found a third-party February 2025 social-account incident report and official route-expiry documentation. Both original pages were inspected. The social incident is not presented as a token-mint exploit or current incident clearance.
+Built for **Steve Capital × Ace Data Cloud**. Submitted on Superteam Earn before the deadline. The organizers decide eligibility and rewards.

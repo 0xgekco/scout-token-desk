@@ -1,0 +1,468 @@
+{
+  "project": "Scout",
+  "snapshotUtc": "2026-12-24T22:14:00Z",
+  "agentHandle": "gekco_trader",
+  "agentWallet": "J8kKHETVx25Wtd6tpf9KcWR6amvVzM94G1b3mj4n6nFE",
+  "socialPost": "https://x.com/gekco_dev/status/2136228623569023205",
+  "successfulSearches": 18,
+  "successfulModelCalls": 37,
+  "creditsConsumed": "2.918930139350999682396",
+  "modelCallScope": "Includes runtime discovery, including discovery during an aborted run; these are billing records, not 37 completed research reports.",
+  "records": [
+    {
+      "id": "c0286d8b-aff6-4b39-a5f3-90573775f61b",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "5.7187261999999996e-05",
+      "trace": "1e9cacb4-332c-4f38-a736-dfb2603f66b7",
+      "createdAt": "2026-12-24T18:59:37.334420+00:00"
+    },
+    {
+      "id": "88157f8d-a4f3-402c-852b-cfe8b7c065ae",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.030136840990999995",
+      "trace": "bf8ffc41-46ee-483b-81d8-53671d05fe32",
+      "createdAt": "2026-12-24T19:00:48.042884+00:00"
+    },
+    {
+      "id": "832f50db-89fc-4dbc-8e46-207e1154a2d1",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.011677964589999992",
+      "trace": "3c25832b-02cc-4eab-9dc1-62c316a2a382",
+      "createdAt": "2026-12-24T19:00:52.058266+00:00"
+    },
+    {
+      "id": "a4055515-437f-47c5-bc29-8ee38871ccfd",
+      "api": "Google SERP API",
+      "status": 200,
+      "credits": "0.01",
+      "trace": "3297eea0-a08e-47f3-b829-5b0b12e8f915",
+      "createdAt": "2026-12-24T19:00:56.292393+00:00"
+    },
+    {
+      "id": "bef804d7-8b53-47ce-8787-461dddb1ba9f",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.017288414566",
+      "trace": "152bb920-c552-428b-8c34-a3835e0dc4f5",
+      "createdAt": "2026-12-24T19:01:00.668704+00:00"
+    },
+    {
+      "id": "bf5e3707-6e24-4c6d-a1a7-590a9b433cd3",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.001746734923",
+      "trace": "c9cc2fd5-2deb-4549-a5db-1333d91bec1e",
+      "createdAt": "2026-12-24T19:01:19.386137+00:00"
+    },
+    {
+      "id": "84580b82-9267-450c-b5d3-3f3acfe621a4",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.039694681604",
+      "trace": "8a93c6ff-b00e-4e2d-99cc-d710a97ea88f",
+      "createdAt": "2026-12-24T19:02:15.013005+00:00"
+    },
+    {
+      "id": "86fa8073-98b1-4605-8685-61b52060df79",
+      "api": "Google SERP API",
+      "status": 200,
+      "credits": "0.01",
+      "trace": "4f3b6311-8340-45e6-80a9-777304219a98",
+      "createdAt": "2026-12-24T19:02:21.379114+00:00"
+    },
+    {
+      "id": "1b519f27-3fcc-4456-a0d7-e0011ba1039e",
+      "api": "Google SERP API",
+      "status": 200,
+      "credits": "0.01",
+      "trace": "00229ed3-71da-49f4-b0a5-6198649fc96a",
+      "createdAt": "2026-12-24T19:02:21.446498+00:00"
+    },
+    {
+      "id": "448c5f26-4545-4b00-9761-43f5160e2f46",
+      "api": "Google SERP API",
+      "status": 200,
+      "credits": "0.01",
+      "trace": "e7d1d9ca-df4f-4cc5-bb07-75ee1757cba0",
+      "createdAt": "2026-12-24T19:02:21.761271+00:00"
+    },
+    {
+      "id": "734c41d9-3288-45ba-b884-d9298e00e0f4",
+      "api": "Google SERP API",
+      "status": 200,
+      "credits": "0.01",
+      "trace": "e5fb6413-f05b-4e9b-a482-2513f6a9fc5a",
+      "createdAt": "2026-12-24T19:02:21.880874+00:00"
+    },
+    {
+      "id": "b3bd580e-65e4-4abd-bb3d-a1fe2788f147",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.031671011601",
+      "trace": "2add7be2-5858-4842-93e2-6ed8b1b934cc",
+      "createdAt": "2026-12-24T19:02:34.340267+00:00"
+    },
+    {
+      "id": "1ab74300-73e9-4a54-ae40-4935be7404d4",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.0007257736709999999",
+      "trace": "9a482007-2e74-48b9-9aab-1953e5a8ec92",
+      "createdAt": "2026-12-24T19:03:06.402973+00:00"
+    },
+    {
+      "id": "79f0d4a4-c31d-4800-a40a-a68a58c88b6b",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.051028689927",
+      "trace": "74a9531d-4d7e-4365-b38e-a9d8bb04d899",
+      "createdAt": "2026-12-24T19:04:01.183675+00:00"
+    },
+    {
+      "id": "37a0e2b5-84fc-4b32-98dd-218c17350be0",
+      "api": "Google SERP API",
+      "status": 200,
+      "credits": "0.01",
+      "trace": "d25b4c58-5f89-495e-bbe6-21f3880148f2",
+      "createdAt": "2026-12-24T19:04:05.873254+00:00"
+    },
+    {
+      "id": "77f2180f-271e-4b94-882c-4e8d82cc9154",
+      "api": "Google SERP API",
+      "status": 200,
+      "credits": "0.01",
+      "trace": "7473a4a8-5133-4926-a9d0-50a273349fb9",
+      "createdAt": "2026-12-24T19:04:06.097888+00:00"
+    },
+    {
+      "id": "e8a2e6d7-9cb7-40ca-a655-d4ad6ab1ef22",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.01912533876399999",
+      "trace": "64559898-ad56-4f95-a14f-ae8a9891c507",
+      "createdAt": "2026-12-24T19:04:10.706541+00:00"
+    },
+    {
+      "id": "10b772ef-3589-4db5-9527-e04d21d45fc0",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.0009511588789999998",
+      "trace": "0901827e-46b4-4b3b-9802-22e79b51833b",
+      "createdAt": "2026-12-24T19:04:22.642187+00:00"
+    },
+    {
+      "id": "bd1ee062-7adf-4d1a-a260-b7e9bf2c3ef9",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.05627730278999999",
+      "trace": "49107e3a-d61d-4185-8156-7ced9c9f2bd7",
+      "createdAt": "2026-12-24T20:15:45.207549+00:00"
+    },
+    {
+      "id": "cd5485b2-fad9-44ea-a153-5d348e84cd7a",
+      "api": "Google SERP API",
+      "status": 200,
+      "credits": "0.01",
+      "trace": "942ed1c0-b43a-4f8f-97a5-bb7752c99ac2",
+      "createdAt": "2026-12-24T20:15:51.782849+00:00"
+    },
+    {
+      "id": "2284919c-f01d-40e0-b6a7-9804b3cb9fa9",
+      "api": "Google SERP API",
+      "status": 200,
+      "credits": "0.01",
+      "trace": "e883129b-a0cc-45f4-b7c4-230e7ed2021f",
+      "createdAt": "2026-12-24T20:15:51.796823+00:00"
+    },
+    {
+      "id": "963484fc-d517-4325-9b9d-f46a268e897d",
+      "api": "Google SERP API",
+      "status": 200,
+      "credits": "0.01",
+      "trace": "68b241af-b211-46a7-a2a4-adb243d8aa9f",
+      "createdAt": "2026-12-24T20:15:52.176243+00:00"
+    },
+    {
+      "id": "e058769d-12e0-471f-b8ab-611405c8ffbe",
+      "api": "Google SERP API",
+      "status": 200,
+      "credits": "0.01",
+      "trace": "223b76a5-9aca-4ab4-b5a6-467e7ce61173",
+      "createdAt": "2026-12-24T20:15:52.186219+00:00"
+    },
+    {
+      "id": "6c550cf7-ead7-4288-9051-c1fd8d69a939",
+      "api": "Google SERP API",
+      "status": 200,
+      "credits": "0.01",
+      "trace": "c29a9d77-07f6-47b7-9089-6a679677432c",
+      "createdAt": "2026-12-24T20:15:52.194177+00:00"
+    },
+    {
+      "id": "92df6930-4d0e-435f-822f-e27e7fbe63ee",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.025023404791",
+      "trace": "1a0d9e25-d200-47c5-b9a9-579c7d4cd1f7",
+      "createdAt": "2026-12-24T20:15:55.499372+00:00"
+    },
+    {
+      "id": "51aacf0b-e387-4fc2-8698-f9e4d7fdd24b",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.0009208831949999998",
+      "trace": "0f003775-043e-4c5d-925c-14caf33c6f09",
+      "createdAt": "2026-12-24T20:16:10.192769+00:00"
+    },
+    {
+      "id": "7482c605-dc86-48ad-a57a-18b1356883f4",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.062315603262",
+      "trace": "7cac44aa-5fba-4d26-b752-c479abb50acd",
+      "createdAt": "2026-12-24T22:09:08.232059+00:00"
+    },
+    {
+      "id": "df4ef317-c2a5-4413-a324-f8da58e8eaa0",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.039389173636",
+      "trace": "31a71b17-1458-43bd-8424-5f3f1086a267",
+      "createdAt": "2026-12-24T22:09:13.345057+00:00"
+    },
+    {
+      "id": "452af279-69d1-4d36-861f-c2fbd2d483fc",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.04532318508999999",
+      "trace": "ec06caad-7db8-4fbc-8f01-92275be5dc76",
+      "createdAt": "2026-12-24T22:09:19.137802+00:00"
+    },
+    {
+      "id": "021c0296-d96b-4302-aa72-7fe96a343129",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.05081105164199999",
+      "trace": "3a050a88-ddc6-4ab2-9261-09533cce8aec",
+      "createdAt": "2026-12-24T22:09:24.765193+00:00"
+    },
+    {
+      "id": "0b504e46-0f36-4d12-adfa-476ed86abcc7",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.041467236635999986",
+      "trace": "eab948ca-1d5e-4869-bc3b-c5cfb062045b",
+      "createdAt": "2026-12-24T22:09:29.831598+00:00"
+    },
+    {
+      "id": "f60c73e4-4af9-43a3-a546-d520130c127a",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.05899807051199999",
+      "trace": "16893923-33c2-4f0c-a09e-635cce5a114d",
+      "createdAt": "2026-12-24T22:09:35.737797+00:00"
+    },
+    {
+      "id": "5d451486-6d44-4aaa-984d-dfd670e298a6",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.06491315972999998",
+      "trace": "b8e1e75a-95e7-4f85-a3b4-1104f5331c6a",
+      "createdAt": "2026-12-24T22:09:41.898835+00:00"
+    },
+    {
+      "id": "21a24e43-849d-4145-8295-129867a8db4a",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.07072396624999999",
+      "trace": "7fc4ccd1-d9b1-4508-9b2c-eb3b0a2132cf",
+      "createdAt": "2026-12-24T22:09:48.659915+00:00"
+    },
+    {
+      "id": "b63089a4-28de-4f42-a6fc-e1ca307e6441",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.07658523213999997",
+      "trace": "f7be64dd-bd0c-410e-a7c3-6e98861e4ff0",
+      "createdAt": "2026-12-24T22:09:55.336460+00:00"
+    },
+    {
+      "id": "a73be764-3c0d-4612-997e-ea136f8eca50",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.082466681778",
+      "trace": "a6bb4c80-d4b5-49f0-9ec6-a32dea1fedc4",
+      "createdAt": "2026-12-24T22:10:02.218488+00:00"
+    },
+    {
+      "id": "e89eb0bd-6b51-4a36-a7fa-3b02bc22cefc",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.08823039288600001",
+      "trace": "bada4aa4-8431-4af2-98db-b18208b829c0",
+      "createdAt": "2026-12-24T22:10:09.488104+00:00"
+    },
+    {
+      "id": "e4a66995-aaa4-4bbf-9162-baa161191d11",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.09416230189399995",
+      "trace": "74fcf44a-4a53-4eb3-b1f9-77da72e49cb0",
+      "createdAt": "2026-12-24T22:10:16.077681+00:00"
+    },
+    {
+      "id": "bdd6fe35-2022-42ca-aed3-32c8316b4ed5",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.09978472676599998",
+      "trace": "4d486baa-ad1a-4f0e-abcf-21c86477743d",
+      "createdAt": "2026-12-24T22:10:23.427521+00:00"
+    },
+    {
+      "id": "1b19df82-9eee-4244-a6bf-e166fe5de0ba",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.10577045910199999",
+      "trace": "04abf0f7-56f3-4a0e-969a-3bee976e361b",
+      "createdAt": "2026-12-24T22:10:30.066090+00:00"
+    },
+    {
+      "id": "e866e89a-c4fc-489c-a613-a37b9d0d9464",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.11168218436199996",
+      "trace": "daf05127-3b9c-4aee-a959-bac29e8ac32f",
+      "createdAt": "2026-12-24T22:10:37.761332+00:00"
+    },
+    {
+      "id": "d8214b4c-3873-4c12-ac38-79dfa5c9f0b7",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.11750644671399996",
+      "trace": "579b619b-4682-46da-a387-c508309a74c4",
+      "createdAt": "2026-12-24T22:10:45.493937+00:00"
+    },
+    {
+      "id": "4395117b-25d0-4af8-a04b-d1437f11e051",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.12345181155400001",
+      "trace": "bae04099-511c-4eee-82a8-9b14c432f9e3",
+      "createdAt": "2026-12-24T22:10:52.846452+00:00"
+    },
+    {
+      "id": "2b703b37-ea62-4630-a81e-f831d45319e8",
+      "api": "OpenAI Chat Completion API",
+      "status": 499,
+      "credits": "0.0",
+      "trace": "d7882398-5463-4a7a-ab81-0b6b3d4a4834",
+      "createdAt": "2026-12-24T22:11:00.628212+00:00"
+    },
+    {
+      "id": "21f3a20c-208c-41e0-a8fc-46059eea6dea",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.443498072315",
+      "trace": "e419fcd8-e53d-49a6-91cf-1e0f0157326c",
+      "createdAt": "2026-12-24T22:11:31.598700+00:00"
+    },
+    {
+      "id": "cb8af8d1-9f97-436f-9a28-196a8d7caea5",
+      "api": "Google SERP API",
+      "status": 200,
+      "credits": "0.01",
+      "trace": "cb5cf62e-1ca0-4690-84ae-cd80ef17cf3b",
+      "createdAt": "2026-12-24T22:11:39.850953+00:00"
+    },
+    {
+      "id": "8752c951-cdb9-41c0-b7d0-1fa8d4745a4d",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.11150786159899999",
+      "trace": "9db79d9e-1109-4a1c-95e4-a07eb665073a",
+      "createdAt": "2026-12-24T22:11:43.355051+00:00"
+    },
+    {
+      "id": "c968e2a4-8e3a-4e8f-a5d6-f3873c305eb1",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.000692975114",
+      "trace": "72125d2b-87cd-4eee-b027-11ecaf3d7678",
+      "createdAt": "2026-12-24T22:11:49.081996+00:00"
+    },
+    {
+      "id": "ecea739f-09d3-4d22-a86b-db410e881421",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.44402621390900004",
+      "trace": "98445c68-a92f-4c0e-bdad-5387080f2365",
+      "createdAt": "2026-12-24T22:12:15.594622+00:00"
+    },
+    {
+      "id": "d4164c03-7889-4c4e-96e2-9e8be677505f",
+      "api": "Google SERP API",
+      "status": 200,
+      "credits": "0.01",
+      "trace": "26940d23-7182-4d6d-8c69-4085b83015ca",
+      "createdAt": "2026-12-24T22:12:24.390811+00:00"
+    },
+    {
+      "id": "c202ccdd-bbb7-4c86-914b-ae73a16f14bb",
+      "api": "Google SERP API",
+      "status": 200,
+      "credits": "0.01",
+      "trace": "86d06f2e-e81b-4d90-9d2e-03b281161552",
+      "createdAt": "2026-12-24T22:12:24.406819+00:00"
+    },
+    {
+      "id": "143141df-84a8-4ba4-bea0-cc3181aa02f6",
+      "api": "Google SERP API",
+      "status": 200,
+      "credits": "0.01",
+      "trace": "b3cae060-2345-425c-bbd5-aef6d4eb8d4a",
+      "createdAt": "2026-12-24T22:12:24.476884+00:00"
+    },
+    {
+      "id": "d0bb1fee-7731-4709-8383-ef973fc9975b",
+      "api": "Google SERP API",
+      "status": 200,
+      "credits": "0.01",
+      "trace": "76e40fcf-2287-47ae-9ce3-e6004ccb0022",
+      "createdAt": "2026-12-24T22:12:24.486728+00:00"
+    },
+    {
+      "id": "339991f2-0288-4c46-b04b-19677897ffba",
+      "api": "Google SERP API",
+      "status": 200,
+      "credits": "0.01",
+      "trace": "b2a803c0-36ed-4b94-9f0b-e17efc9980a7",
+      "createdAt": "2026-12-24T22:12:24.500804+00:00"
+    },
+    {
+      "id": "61bf6cd5-1076-44f5-bed9-16f5e7941db1",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.11865458821499993",
+      "trace": "6d8b9b62-0d91-4d6f-8095-76087d662cb9",
+      "createdAt": "2026-12-24T22:12:29.080969+00:00"
+    },
+    {
+      "id": "4d910526-c523-4d13-bfeb-8549685a38a7",
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": "0.0006433566909999999",
+      "trace": "5972b4fd-063f-42a6-90c8-9de772ba688e",
+      "createdAt": "2026-12-24T22:12:42.271241+00:00"
+    }
+  ],
+  "fundingProof": {
+    "transaction": "313g7cyVwJcc5LMBQoRjmYE7JvvX3remYRLnYXBxCB9Qv6EJNUKAJcoXrudKHermg5NsPjKwHcuYKErKrsSVo1Bt",
+    "url": "https://solscan.io/tx/313g7cyVwJcc5LMBQoRjmYE7JvvX3remYRLnYXBxCB9Qv6EJNUKAJcoXrudKHermg5NsPjKwHcuYKErKrsSVo1Bt",
+    "finalizedSlot": 485500608,
+    "amountUsdc": 20.1,
+    "scope": "Existing funding transaction; not a newly performed trade"
+  }
+}
