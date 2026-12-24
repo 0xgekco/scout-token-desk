@@ -4,7 +4,7 @@
   "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
   "symbol": "JUP",
   "name": "Jupiter",
-  "researchAt": "2026-12-24T19:04:22Z",
+  "researchAt": "2026-12-24T20:16:10Z",
   "verdict": "NEEDS MORE EVIDENCE",
   "sources": [
     {
@@ -41,19 +41,43 @@
       "url": "https://developers.jup.ag/docs/swap/v1/get-quote",
       "scope": "Documentation describes quote fields. Scout has not obtained an executable quote or simulated a transaction.",
       "excerpt": "Pass inputMint, outputMint, amount, and slippageBps to receive the best route with price impact and detailed swap info."
+    },
+    {
+      "id": "incident",
+      "title": "Dated X-account compromise reporting",
+      "url": "https://www.fxstreet.com/cryptocurrencies/news/jupiter-exchange-x-account-hacked-perpetrator-promotes-fake-memecoins-202502060440",
+      "scope": "Third-party article dated February 6, 2025 reports compromised social access and promotion of fraudulent memecoins. It does not establish a JUP mint exploit, current remediation, or incident clearance.",
+      "excerpt": "Jupiter (JUP) exchange’s official X account was hacked on Thursday. A hacker compromised the JUP X account and promoted fraudulent memecoins, leading to a rug pull.",
+      "type": "Third-party article"
+    },
+    {
+      "id": "expiry",
+      "title": "Order validity and RFQ quote expiry",
+      "url": "https://developers.jup.ag/docs/swap/order-and-execute",
+      "scope": "Official documentation distinguishes transaction block-height expiry and market-maker RFQ quote expiry. No actual order was requested by Scout.",
+      "excerpt": "RFQ routes (JupiterZ): expireAt is the quote expiry timestamp from the market maker. RFQ quotes are typically shorter-lived than aggregator quotes. These are guidelines, not guarantees of execution."
+    },
+    {
+      "id": "onchain",
+      "title": "Finalized Solana mint account snapshot",
+      "url": "https://explorer.solana.com/address/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "scope": "Read-only getAccountInfo from Solana mainnet RPC at slot 485531975; mintAuthority and freezeAuthority are null. This snapshot does not prove holder distribution, project safety or future behavior.",
+      "excerpt": "{\n  \"mint\": \"JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN\",\n  \"retrievedAt\": \"2026-12-24T20:32:42.778Z\",\n  \"slot\": 485531975,\n  \"commitment\": \"finalized\",\n  \"owner\": \"TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA\",\n  \"info\": {\n    \"decimals\": 6,\n    \"freezeAuthority\": null,\n    \"isInitialized\": true,\n    \"mintAuthority\": null,\n    \"supply\": \"6861485270940263\"\n  },\n  \"endpoint\": \"https://api.mainnet-beta.solana.com\",\n  \"method\": \"getAccountInfo\",\n  \"readOnly\": true\n}",
+      "type": "On-chain snapshot"
     }
   ],
   "findings": [
     {
       "id": "identity",
       "category": "01 / IDENTITY",
-      "title": "The exact mint appears in Jupiter docs.",
-      "summary": "A primary-source reference ties this mint to JUP. Token authorities remain unchecked.",
+      "title": "Exact identity. Authorities checked on-chain.",
+      "summary": "Official docs reference this JUP mint. A finalized RPC snapshot shows no mint or freeze authority.",
       "status": "Source checked",
       "sources": [
-        "identity"
+        "identity",
+        "onchain"
       ],
-      "gap": "Read current mint and freeze authorities and verify the token program on-chain."
+      "gap": "Check the token program, holder distribution and subsequent authority state when preparing a real transaction."
     },
     {
       "id": "tokenomics",
@@ -81,22 +105,25 @@
     {
       "id": "incidents",
       "category": "04 / INCIDENTS",
-      "title": "No incident clearance established.",
-      "summary": "The initial incident search returned irrelevant results. Scout keeps this question unresolved.",
-      "status": "Unresolved",
-      "sources": [],
-      "gap": "Run focused incident searches, review official statements, and check status and exploit disclosures."
+      "title": "A social compromise is documented.",
+      "summary": "A February 2025 report describes compromised Jupiter X access. This does not establish a JUP mint exploit or current clearance.",
+      "status": "Scope limited",
+      "sources": [
+        "incident"
+      ],
+      "gap": "Review direct official incident statements and remediation, and separate social-channel incidents from protocol exploits."
     },
     {
       "id": "execution",
       "category": "05 / EXECUTION",
-      "title": "A pool price is not a swap quote.",
-      "summary": "Quote safeguards are documented; no route quote, simulation or execution was performed.",
-      "status": "Unresolved",
+      "title": "Expiry depends on the route.",
+      "summary": "Official docs distinguish transaction block-height validity and RFQ quote expiry. Pool prices still are not executable quotes.",
+      "status": "Scope limited",
       "sources": [
-        "quote"
+        "quote",
+        "expiry"
       ],
-      "gap": "Obtain a fresh amount-specific quote and check price impact, minimum output, fees, and simulation."
+      "gap": "Obtain a fresh amount-specific quote; verify token warnings, minimum output, fees, expiry and simulation."
     }
   ],
   "queries": [
@@ -134,6 +161,31 @@
       "id": "R7",
       "topic": "Execution follow-up",
       "query": "site:developers.jup.ag/docs \"slippage\" \"price impact\""
+    },
+    {
+      "id": "R8",
+      "topic": "Dated incident reporting",
+      "query": "\"Jupiter\" \"X account\" \"compromised\" 2025 official"
+    },
+    {
+      "id": "R9",
+      "topic": "Token authorities",
+      "query": "\"JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN\" \"mint authority\" \"freeze\""
+    },
+    {
+      "id": "R10",
+      "topic": "Holder concentration",
+      "query": "\"JUP\" \"holder concentration\" \"Jupiter\" token"
+    },
+    {
+      "id": "R11",
+      "topic": "Token warnings",
+      "query": "site:developers.jup.ag \"token warnings\" \"shield\""
+    },
+    {
+      "id": "R12",
+      "topic": "Quote expiry",
+      "query": "site:developers.jup.ag \"expireAt\" \"get order\""
     }
   ],
   "receipts": [
@@ -184,6 +236,41 @@
       "at": "2026-12-24T19:04:05Z",
       "durationMs": 3628,
       "queryGroup": "R6–R7 group",
+      "status": "succeeded"
+    },
+    {
+      "id": "mcp_c890ab58-0e60-486f-9f91-a52713c148cd",
+      "durationMs": 3100,
+      "at": "2026-12-24T20:15:51Z",
+      "queryGroup": "R8–R12 group",
+      "status": "succeeded"
+    },
+    {
+      "id": "mcp_a898585f-695d-4e4c-a060-ac5ca8eccf38",
+      "durationMs": 2161,
+      "at": "2026-12-24T20:15:51Z",
+      "queryGroup": "R8–R12 group",
+      "status": "succeeded"
+    },
+    {
+      "id": "mcp_9cbb3154-2e61-493d-98ae-a9610b233f6d",
+      "durationMs": 1316,
+      "at": "2026-12-24T20:15:51Z",
+      "queryGroup": "R8–R12 group",
+      "status": "succeeded"
+    },
+    {
+      "id": "mcp_514ab55c-39d3-49b7-92de-d8c216f9668b",
+      "durationMs": 2106,
+      "at": "2026-12-24T20:15:51Z",
+      "queryGroup": "R8–R12 group",
+      "status": "succeeded"
+    },
+    {
+      "id": "mcp_44c55b52-650f-4d9c-9d58-c5bae5baf706",
+      "durationMs": 2866,
+      "at": "2026-12-24T20:15:51Z",
+      "queryGroup": "R8–R12 group",
       "status": "succeeded"
     }
   ],
@@ -313,15 +400,88 @@
       "credits": 0.0009511588789999998,
       "traceId": "0901827e-46b4-4b3b-9802-22e79b51833b",
       "at": "2026-12-24T19:04:22.642187+00:00"
+    },
+    {
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": 0.05627730278999999,
+      "traceId": "49107e3a-d61d-4185-8156-7ced9c9f2bd7",
+      "at": "2026-12-24T20:15:45.207549+00:00"
+    },
+    {
+      "api": "Google SERP API",
+      "status": 200,
+      "credits": 0.01,
+      "traceId": "942ed1c0-b43a-4f8f-97a5-bb7752c99ac2",
+      "at": "2026-12-24T20:15:51.782849+00:00"
+    },
+    {
+      "api": "Google SERP API",
+      "status": 200,
+      "credits": 0.01,
+      "traceId": "e883129b-a0cc-45f4-b7c4-230e7ed2021f",
+      "at": "2026-12-24T20:15:51.796823+00:00"
+    },
+    {
+      "api": "Google SERP API",
+      "status": 200,
+      "credits": 0.01,
+      "traceId": "68b241af-b211-46a7-a2a4-adb243d8aa9f",
+      "at": "2026-12-24T20:15:52.176243+00:00"
+    },
+    {
+      "api": "Google SERP API",
+      "status": 200,
+      "credits": 0.01,
+      "traceId": "223b76a5-9aca-4ab4-b5a6-467e7ce61173",
+      "at": "2026-12-24T20:15:52.186219+00:00"
+    },
+    {
+      "api": "Google SERP API",
+      "status": 200,
+      "credits": 0.01,
+      "traceId": "c29a9d77-07f6-47b7-9089-6a679677432c",
+      "at": "2026-12-24T20:15:52.194177+00:00"
+    },
+    {
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": 0.025023404791,
+      "traceId": "1a0d9e25-d200-47c5-b9a9-579c7d4cd1f7",
+      "at": "2026-12-24T20:15:55.499372+00:00"
+    },
+    {
+      "api": "OpenAI Chat Completion API",
+      "status": 200,
+      "credits": 0.0009208831949999998,
+      "traceId": "0f003775-043e-4c5d-925c-14caf33c6f09",
+      "at": "2026-12-24T20:16:10.192769+00:00"
     }
   ],
   "billingSummary": {
-    "searchCalls": 7,
-    "modelCalls": 11,
-    "searchCredits": 0.07,
-    "totalCredits": 0.27410379677799995,
+    "searchCalls": 12,
+    "modelCalls": 14,
+    "searchCredits": 0.12,
+    "totalCredits": 0.406325387554,
     "model": "gpt-4.1-mini",
     "endpoint": "https://api.acedata.cloud/openai"
   },
-  "evidenceNote": "Steve receipt IDs and Ace billing trace IDs are different identifiers. Group timestamps corroborate the runs; exact receipt-to-query mapping within each grouped run has not been established. Primary sources were inspected after the Ace research."
+  "evidenceNote": "Steve receipts and Ace billing trace IDs are different identifiers. Group timestamps corroborate searches; exact receipt-to-query mappings within grouped runs remain unproven. Original pages and the separate read-only RPC snapshot were checked after Ace research. Search R11 returned no organic results; holder concentration remains unresolved.",
+  "onchainSnapshot": {
+    "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+    "retrievedAt": "2026-12-24T20:32:42.778Z",
+    "slot": 485531975,
+    "commitment": "finalized",
+    "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+    "info": {
+      "decimals": 6,
+      "freezeAuthority": null,
+      "isInitialized": true,
+      "mintAuthority": null,
+      "supply": "6861485270940263"
+    },
+    "endpoint": "https://api.mainnet-beta.solana.com",
+    "method": "getAccountInfo",
+    "readOnly": true
+  }
 }

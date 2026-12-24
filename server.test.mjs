@@ -22,7 +22,7 @@ test('HTTP server rejects writes, invalid mints and private evidence paths; serv
 });
 test('dossier preserves actual billing totals and does not invent exact grouped receipt mappings',async()=>{
  const d=JSON.parse(await readFile(new URL('./dossier.json',import.meta.url)));
- assert.equal(d.receipts.length,7);assert.equal(d.billing.length,18);assert.equal(d.billing.filter(x=>x.api==='Google SERP API').length,7);assert.ok(d.billing.every(x=>x.status===200));
+ assert.equal(d.receipts.length,12);assert.equal(d.billing.length,26);assert.equal(d.billing.filter(x=>x.api==='Google SERP API').length,12);assert.ok(d.billing.every(x=>x.status===200));
  assert.ok(Math.abs(d.billing.reduce((n,x)=>n+x.credits,0)-d.billingSummary.totalCredits)<1e-12);
- assert.equal(d.verdict,'NEEDS MORE EVIDENCE');assert.match(d.receipts[1].queryGroup,/group/);
+ assert.equal(d.onchainSnapshot.info.mintAuthority,null);assert.equal(d.onchainSnapshot.info.freezeAuthority,null);assert.equal(d.onchainSnapshot.slot,485531975);assert.equal(d.verdict,'NEEDS MORE EVIDENCE');assert.match(d.receipts[1].queryGroup,/group/);
 });
