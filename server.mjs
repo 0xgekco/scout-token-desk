@@ -4,7 +4,7 @@ import {fileURLToPath} from 'node:url';
 import path from 'node:path';
 const root=path.dirname(fileURLToPath(import.meta.url));
 const types={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.json':'application/json; charset=utf-8','.ttf':'font/ttf','.txt':'text/plain; charset=utf-8'};
-const allowed=new Set(['index.html','app.js','style.css','dossier.json','dossier.js','assets/manrope-400.ttf','assets/manrope-600.ttf','assets/manrope-800.ttf','assets/Manrope-OFL.txt']);
+const allowed=new Set(['index.html','app.js','style.css','dossier.json','dossier.js','assets/manrope-400.ttf','assets/manrope-600.ttf','assets/manrope-800.ttf','assets/Manrope-OFL.txt','manrope-400.ttf','manrope-600.ttf','manrope-800.ttf','Manrope-OFL.txt']);
 const alphabet='123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz';
 export function validMint(value){
  if(typeof value!=='string'||value.length<32||value.length>44)return false;
